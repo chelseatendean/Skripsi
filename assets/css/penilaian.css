@@ -1,0 +1,274 @@
+/* General Styles for Penilaian Page */
+main {
+    margin-left: 250px;
+    /* Default dengan sidebar terlihat di desktop */
+    padding: 20px;
+    flex: 1;
+    transition: margin-left 0.3s ease;
+}
+
+main.hidden-sidebar {
+    margin-left: 0;
+    /* Sidebar disembunyikan di desktop */
+}
+
+/* Heading */
+main h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Button Styles */
+.action-buttons {
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.action-buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.action-buttons button i {
+    margin-right: 5px;
+}
+
+/* Edit All Button */
+.edit-all-button {
+    background-color: #17a2b8;
+    /* Warna cyan untuk edit */
+    color: white;
+}
+
+.edit-all-button:hover {
+    background-color: #138496;
+}
+
+/* Save Button */
+.save-button {
+    background-color: #0d6efd;
+    /* Warna biru untuk simpan */
+    color: white;
+}
+
+.save-button:hover {
+    background-color: #0b5ed7;
+}
+
+/* Delete All Button */
+.delete-all-button {
+    background-color: #e74c3c;
+    /* Warna merah untuk hapus */
+    color: white;
+}
+
+.delete-all-button:hover {
+    background-color: #c0392b;
+}
+
+/* Disabled Button */
+.action-buttons button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Periode Selector */
+.periode-selector {
+    margin-bottom: 1rem;
+}
+
+.periode-selector form {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.periode-selector label {
+    margin: 0;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.periode-selector select,
+.periode-selector button {
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.periode-selector button {
+    background-color: #0d6efd;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.periode-selector button:hover {
+    background-color: #0b5ed7;
+}
+
+/* Table Styles */
+.table-container {
+    overflow-x: auto;
+    /* Scroll horizontal untuk mobile */
+}
+
+table {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+table th,
+table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #2c3e50;
+    color: white;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+table input[type="number"] {
+    width: 80px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+}
+
+table input[type="number"]:disabled {
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Action Links */
+table td a {
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    margin-right: 0.5rem;
+}
+
+.edit-penilaian {
+    color: #17a2b8;
+    /* Warna cyan untuk edit */
+}
+
+.edit-penilaian:hover {
+    color: #138496;
+}
+
+.delete-penilaian {
+    color: #e74c3c;
+    /* Warna merah untuk hapus */
+}
+
+.delete-penilaian:hover {
+    color: #c0392b;
+}
+
+table td a i {
+    margin-right: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    main {
+        margin-left: 0;
+        /* Tidak ada margin di mobile */
+    }
+
+    main.active {
+        margin-left: 250px;
+        /* Margin saat sidebar aktif di mobile */
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    table th,
+    table td {
+        padding: 10px;
+    }
+
+    table input[type="number"] {
+        width: 60px;
+        font-size: 12px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .action-buttons button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .periode-selector form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .periode-selector select,
+    .periode-selector button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    main h2 {
+        font-size: 24px;
+    }
+
+    table th,
+    table td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    table input[type="number"] {
+        width: 50px;
+        font-size: 11px;
+    }
+
+    .action-buttons button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .periode-selector select,
+    .periode-selector button {
+        font-size: 12px;
+    }
+}
